@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>撅起来_报数口令训练_团队节奏口号</title>
+<meta name="description" content="撅起来报数是一款围绕口令节奏与团队配合打造的趣味训练品牌，提供动作分解、报数节拍、课程安排与线上直播，帮助团队快速融入整齐氛围。">
+<meta name="keywords" content="撅起来,报数,口令训练,团队节奏,报数口令,趣味训练">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#14495d;
+  --brand-light:#e8f3f7;
+  --accent:#e8803a;
+  --accent-soft:#fdeadd;
+  --ink:#1c2a33;
+  --muted:#5b6b76;
+  --line:#d8e3e8;
+  --bg:#f7fafb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,73,93,.10);
+  --shadow-hover:0 14px 34px rgba(20,73,93,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.5px}
+h2{font-size:clamp(1.5rem,3vw,2.15rem)}
+h3{font-size:clamp(1.15rem,2vw,1.4rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+.btn{
+  display:inline-block;padding:.7em 1.6em;border-radius:999px;border:1px solid transparent;
+  font-weight:600;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+  font-size:.98rem;line-height:1.2;background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:transparent;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark)}
+.btn-accent{background:var(--accent)}
+.btn-accent:hover{background:#cf6b2a}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.32rem;font-weight:800;color:var(--brand-dark);letter-spacing:1px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.92rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(232,128,58,.35);
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-dark);
+  transition:transform .25s ease,top .25s ease;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-menu{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap}
+.nav-menu a{
+  padding:.45em .85em;border-radius:8px;font-weight:600;color:var(--ink);
+  transition:background .2s ease,color .2s ease;font-size:.95rem;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-menu a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#12556c 0%,#1f6f8b 45%,#2c8aa8 100%);
+  color:#fff;padding:clamp(3rem,8vw,5.5rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,128,58,.35),transparent 45%),
+             radial-gradient(circle at 12% 88%,rgba(255,255,255,.12),transparent 40%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.32em 1em;border-radius:999px;font-size:.85rem;letter-spacing:1.5px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(2rem,5vw,3.1rem);color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd9b8}
+.hero p{color:rgba(255,255,255,.92);font-size:clamp(1rem,1.8vw,1.12rem);max-width:46ch}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.75)}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats .num{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;color:#ffd9b8;line-height:1.1}
+.hero-stats .lab{font-size:.86rem;color:rgba(255,255,255,.85)}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.2)}
+
+/* Section base */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.82rem;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.sec-head h2{color:var(--brand-dark)}
+.sec-head p{color:var(--muted);margin:0}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;height:100%;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9d4dd}
+.card .thumb{border-radius:10px;overflow:hidden;margin-bottom:1rem;background:var(--brand-light)}
+.card h3{color:var(--brand-dark);margin-bottom:.5em}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:1rem;font-size:.85rem;color:var(--muted)}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  position:relative;background:var(--white);border-radius:var(--radius);padding:1.5rem 1.3rem 1.3rem;
+  border:1px solid var(--line);border-top:4px solid var(--brand);transition:box-shadow .25s ease,transform .25s ease;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  font-size:1.8rem;font-weight:800;color:var(--brand-light);
+  position:absolute;top:.6rem;right:.9rem;line-height:1;
+}
+.step h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.45em}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* Feature strip */
+.feature-band{background:var(--brand-light);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature{display:flex;gap:1rem;align-items:flex-start;background:#fff;padding:1.2rem;border-radius:12px;border:1px solid #cfe3ea}
+.feature .ico{
+  width:44px;height:44px;flex:0 0 auto;border-radius:12px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;
+}
+.feature h3{font-size:1rem;margin-bottom:.3em;color:var(--brand-dark)}
+.feature p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* Filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:.42em 1.1em;font-size:.9rem;cursor:pointer;font-weight:600;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.9rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .plus{flex:0 0 auto;font-size:1.25rem;color:var(--accent);transition:transform .25s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* Testimonials */
+.quote-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.quote{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  position:relative;display:flex;flex-direction:column;gap:.7rem;
+}
+.quote::before{content:"“";font-size:3.4rem;color:var(--brand-light);position:absolute;top:-4px;left:14px;line-height:1}
+.quote p{margin:0;color:var(--ink);font-size:.96rem;position:relative;z-index:1}
+.quote .who{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem}
+.quote .avatar{width:40px;height:40px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800}
+.quote .name{font-weight:700;font-size:.9rem;color:var(--brand-dark)}
+.quote .role{font-size:.8rem;color:var(--muted)}
+.quote-actions{display:flex;gap:.6rem;margin-top:.2rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3em .85em;font-size:.82rem;cursor:pointer;color:var(--muted);font-family:inherit;
+  transition:all .2s ease;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b85c1c}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+/* CTA banner */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.4fr 1fr;
+  gap:1.5rem;align-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.cta-band::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(232,128,58,.35)}
+.cta-band h2{color:#fff;position:relative;z-index:1}
+.cta-band p{color:rgba(255,255,255,.9);position:relative;z-index:1;margin-bottom:0}
+.cta-form{display:flex;gap:.6rem;position:relative;z-index:1;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 190px;padding:.75em 1em;border-radius:10px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7)}
+.cta-form input:focus{outline:2px solid #ffd9b8;background:rgba(255,255,255,.22)}
+
+/* Footer */
+.site-footer{background:#0f3746;color:#c9dbe2;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9em}
+.site-footer a{color:#c9dbe2;font-size:.92rem}
+.site-footer a:hover{color:#ffd9b8}
+.site-footer li{margin-bottom:.45em}
+.site-footer p{font-size:.9rem;color:#a9c3cd}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.2rem;font-size:.84rem;color:#8fa9b4}
+
+/* Toast & modal & backtop */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.9rem;
+  z-index:200;transition:transform .35s cubic-bezier(.2,.8,.3,1);box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:flex;bottom:26px;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-4px);background:var(--brand-dark)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,55,70,.6);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{color:var(--brand-dark)}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal-close{margin-top:1.2rem;width:100%}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .feature-list{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;
+    gap:0;border-bottom:1px solid var(--line);padding:.4rem 5%;max-height:0;overflow:hidden;
+    transition:max-height .35s ease;box-shadow:0 12px 24px rgba(20,73,93,.12);
+  }
+  .nav-menu.open{max-height:420px;padding:.6rem 5% 1rem}
+  .nav-menu a{padding:.75em .6em;border-bottom:1px solid var(--line)}
+  .nav-menu a:last-child{border-bottom:0}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .grid-3,.grid-2,.grid-4,.steps,.feature-list,.quote-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero-stats{gap:1.2rem}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;text-align:center}
+  body{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="撅起来 首页">
+      <span class="logo-mark">撅起</span>
+      <span>撅起来</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">
+      <span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#flow">报数流程</a></li>
+        <li><a href="#workshops">活动安排</a></li>
+        <li><a href="#voices">学员反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">口令节奏 · 团队协作 · 趣味训练</span>
+        <h1 id="hero-title">撅起来，一起报数，让节奏成为团队的默契记忆</h1>
+        <p>撅起来是一套以「撅起来」与「报数」为核心的口令训练体系。它把动作分解、口令节拍与人数清点融合在一起，用简单直接的节奏，让每个人在最短时间内找到自己的位置，让队伍从松散走向整齐。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#contact">预约体验课</a>
+          <a class="btn btn-ghost" href="#courses">查看课程体系</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">36</div><div class="lab">套标准报数口令</div></div>
+          <div><div class="num">1.2万</div><div class="lab">位学员参与训练</div></div>
+          <div><div class="num">4.8</div><div class="lab">平均满意度评分</div></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://picsum.photos/seed/jueqilai-hero/720/560" width="720" height="560" alt="撅起来报数训练现场，队伍整齐报数，口令节奏清晰">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌理念</span>
+        <h2 id="about-title">为什么是「撅起来」和「报数」</h2>
+        <p>口令从来不是简单的数字堆积，而是一种把注意力拉回当下的方式。撅起来相信，整齐的报数声背后，是团队信任的建立与情绪的共振。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-01/640/380" alt="教练示范撅起来动作要领，学员围观学习"></div>
+          <h3>动作先行</h3>
+          <p>撅起来的动作分解刻意做得轻松、易学、可重复。学员在身体发力与节奏切换中自然进入状态，不需要复杂的道具，也不会因为难度过高而退场。动作的重复性让每一遍练习都有微小的进步空间。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-02/640/380" alt="队伍按顺序报数，声浪整齐划一"></div>
+          <h3>报数对齐</h3>
+          <p>报数是队伍最诚实的镜子。一声接一声，一个人都不能少。我们设计了口令间隔、气口控制与轮次循环，让报数从零散的喊号变成有呼吸感的节拍，团队因此获得清晰的边界感与秩序感。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-03/640/380" alt="团队成员在训练后击掌庆祝，气氛轻松"></div>
+          <h3>情绪在场</h3>
+          <p>训练结束后，很多学员说最难忘的不是动作，而是那一声声越来越有力的报数。撅起来把情绪留在每一次口令里，不追求表演式的整齐，而是让参与本身成为记忆点，让团队关系在轻松中被重新连接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-band" aria-label="核心特色">
+    <div class="wrap">
+      <div class="feature-list">
+        <div class="feature">
+          <div class="ico">节</div>
+          <div>
+            <h3>节拍分层设计</h3>
+            <p>从慢速口令到紧凑报数，分四档速度，适配不同年龄与体能状态的参与者，避免一开始就吃力。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico">数</div>
+          <div>
+            <h3>人数清点机制</h3>
+            <p>报数同时完成人数确认与位置确认，一次动作解决两件事，让组织者少操心、参与者更专注。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico">合</div>
+          <div>
+            <h3>团队协作训练</h3>
+            <p>通过轮流接数、循环口令与反转报数，训练倾听与预判能力，形成团队默契的自然积累。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" aria-labelledby="courses-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">课程体系</span>
+        <h2 id="courses-title">按人群分层的撅起来报数课程</h2>
+        <p>不同团队对节奏与强度的需求差别很大。撅起来把课程拆成四个方向，覆盖校园社团、企业团建、亲子家庭与兴趣小组，全部围绕口令与报数展开。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="课程标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" data-filter="campus" aria-pressed="false">校园社团</button>
+        <button class="chip" data-filter="team" aria-pressed="false">企业团建</button>
+        <button class="chip" data-filter="family" aria-pressed="false">亲子家庭</button>
+        <button class="chip" data-filter="club" aria-pressed="false">兴趣小组</button>
+      </div>
+
+      <div class="grid grid-4" id="courseGrid">
+        <article class="card course-card" data-cat="campus">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-c1/640/400" alt="校园社团学员练习撅起来报数口令，队列整齐"></div>
+          <h3>校园报数入门</h3>
+          <p>面向社团新成员的基础课，重点练习动作标准与单一报数节奏。课程用十分钟完成一次完整报数流程，适合班会或社团活动开场。</p>
+          <div class="meta"><span>校园社团</span><span>4 课时</span></div>
+        </article>
+        <article class="card course-card" data-cat="team">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-c2/640/400" alt="企业团建现场，全员参与撅起来报数协作训练"></div>
+          <h3>团队协作进阶</h3>
+          <p>加入反向报数、跳数接应与分组对抗，把报数从个人动作升级为协作挑战。适合部门破冰与大型团建活动的核心环节。</p>
+          <div class="meta"><span>企业团建</span><span>6 课时</span></div>
+        </article>
+        <article class="card course-card" data-cat="family">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-c3/640/400" alt="家长与孩子在亲子课上一起做撅起来报数小游戏"></div>
+          <h3>亲子节奏体验</h3>
+          <p>用拍手、跺脚与轻声报数替代高音量口令，孩子在游戏中练习数数与聆听。家长与孩子轮流接数，节奏慢、动作轻、包容度高。</p>
+          <div class="meta"><span>亲子家庭</span><span>3 课时</span></div>
+        </article>
+        <article class="card course-card" data-cat="club">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-c4/640/400" alt="兴趣小组在户外进行撅起来报数训练，气氛活跃"></div>
+          <h3>兴趣小组进阶</h3>
+          <p>面向已经熟悉基础口令的爱好者，增加多声部报数、循环口令接龙与自创节奏环节，鼓励学员编排出属于自己的报数脚本。</p>
+          <div class="meta"><span>兴趣小组</span><span>8 课时</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">报数流程</span>
+        <h2 id="flow-title">四步完成一次完整口令训练</h2>
+        <p>撅起来的训练流程经过反复打磨，从热身到收束都保留了明确的口令节点。新学员第一次参与也能在五分钟内跟上整体节奏。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>队列站定</h3>
+          <p>参与者按人数均匀站位，前后留出半步距离。教练确认空间安全后，用一声「准备」提示动作即将开始，队伍随之安静下来。</p>
+        </article>
+        <article class="step">
+          <h3>撅起准备</h3>
+          <p>口令「撅起来」响起，全员同步完成动作，身体重心下沉、注意力集中。这个动作既是姿态提示，也是一次集体呼吸的机会。</p>
+        </article>
+        <article class="step">
+          <h3>依次报数</h3>
+          <p>从排头开始，一声接一声报出数字，不得抢拍、不得停顿。报数声形成连续声浪，教练据此判断队伍的专注度与默契程度。</p>
+        </article>
+        <article class="step">
+          <h3>收束复位</h3>
+          <p>最后一个数字落下，全员同时复位并报出结束口令。教练简短点评节奏与断层，队伍在轻松的氛围中结束这一轮训练。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="workshops" aria-labelledby="workshops-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">活动安排</span>
+        <h2 id="workshops-title">近期撅起来报数活动与直播排期</h2>
+        <p>线下工作坊与线上直播同步开放。每场活动都会留出自由练习时间，学员可以带着问题现场提问，教练逐个纠正口令节奏。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-w1/720/400" alt="撅起来报数线下工作坊，学员分组练习口令"></div>
+          <h3>12 月 6 日 · 报数节拍工作坊</h3>
+          <p>主题为「慢速报数的呼吸控制」，重点讲解如何在不吃力的情况下保持口令连贯。适合刚入门的学员与需要带队口令的组织者，现场配备助教一对一纠正。</p>
+          <div class="meta"><span>线下·市中心训练馆</span><span>19:00 开始</span></div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-w2/720/400" alt="撅起来报数线上直播课，教练在镜头前示范口令"></div>
+          <h3>12 月 13 日 · 团队协作直播课</h3>
+          <p>直播拆解分组报数的三种接应方式，并演示如何用报数快速完成人数确认。直播间开放连麦，学员可现场参与口令接龙挑战。</p>
+          <div class="meta"><span>线上直播</span><span>20:00 开始</span></div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-w3/720/400" alt="亲子家庭在户外草地上进行撅起来报数游戏"></div>
+          <h3>12 月 20 日 · 亲子节奏体验日</h3>
+          <p>以家庭为单位报名，用轻声报数与拍手接数的方式完成一轮完整口令。现场设有儿童版节奏卡片，家长与孩子共同完成小组报数任务。</p>
+          <div class="meta"><span>亲子专场</span><span>上午场</span></div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqu-w4/720/400" alt="兴趣小组成员在室内排练自创报数节奏"></div>
+          <h3>12 月 27 日 · 自创报数编排营</h3>
+          <p>面向进阶学员的编排活动，小组各自设计一段报数脚本并在现场展示。教练从节奏、衔接与整体感三个角度给出建议，优秀作品将收录进年度口令合集。</p>
+          <div class="meta"><span>进阶场</span><span>全天</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">学员反馈</span>
+        <h2 id="voices-title">他们这样评价撅起来报数</h2>
+        <p>反馈来自参加过不同课程的学员。有人认为报数让团队纪律变得自然，也有人把它当成一种放松方式。以下几条来自真实课堂的现场记录。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="quote">
+          <p>第一次带社团做撅起来报数的时候，我还担心大家不配合。结果报数声一起，整个场地都安静了。那种整齐感是平时排练很久都难达到的。</p>
+          <div class="who">
+            <div class="avatar">林</div>
+            <div>
+              <div class="name">林知远</div>
+              <div class="role">校园社团负责人</div>
+            </div>
+          </div>
+          <div class="quote-actions">
+            <button class="mini-btn like-btn" data-base="42" aria-pressed="false">♥ 有用 <span class="count">42</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>我们部门团建用了团队协作进阶课，报数接龙那一环节笑声就没断过。后来大家开会前还会不自觉报个到，习惯就这么养成了。</p>
+          <div class="who">
+            <div class="avatar">周</div>
+            <div>
+              <div class="name">周雯</div>
+              <div class="role">企业培训专员</div>
+            </div>
+          </div>
+          <div class="quote-actions">
+            <button class="mini-btn like-btn" data-base="36" aria-pressed="false">♥ 有用 <span class="count">36</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>孩子平时坐不住，可是在亲子课上报数报了十几轮都不喊累。拍手加轻声报数的方式很温和，回家还拉着我们一起练。</p>
+          <div class="who">
+            <div class="avatar">陈</div>
+            <div>
+              <div class="name">陈一鸣</div>
+              <div class="role">亲子课学员家长</div>
+            </div>
+          </div>
+          <div class="quote-actions">
+            <button class="mini-btn like-btn" data-base="29" aria-pressed="false">♥ 有用 <span class="count">29</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>我在兴趣小组里学了两期，最大的收获是学会了听别人的节奏。报数这件事看着简单，真要做到不抢拍不拖拍，需要很强的专注。</p>
+          <div class="who">
+            <div class="avatar">何</div>
+            <div>
+              <div class="name">何静宜</div>
+              <div class="role">兴趣小组进阶学员</div>
+            </div>
+          </div>
+          <div class="quote-actions">
+            <button class="mini-btn like-btn" data-base="51" aria-pressed="false">♥ 有用 <span class="count">51</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于撅起来报数的疑问解答</h2>
+        <p>以下是学员与组织者问得最多的几个问题。如果你还有其他疑问，可以在体验课现场直接向教练提出。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没接触过口令训练，能跟得上吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。撅起来的入门课从最慢速的单一报数开始，教练会先做三遍示范再带练。绝大多数没有基础的学员在第二遍就能跟上节奏，不需要提前准备任何动作基础。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">报数时总是抢拍或者慢半拍怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>抢拍通常是因为只盯着前一位而忽略了整体呼吸。建议先把速度降到最低档，跟着教练的节拍器声完成三轮，再把注意力从前一位转移到整个声浪上。课程中有单独的节奏校准练习，可以集中解决这个问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">场地和人数有什么要求？<span class="plus">+</span></button>
+          <div class="faq-a"><p>撅起来报数对场地要求不高，一块能让参与者前后留出半步距离的空地即可，室内外都能开展。人数建议在 6 至 40 人之间，人少时用循环报数补足轮次，人多时用分组报数并行推进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上直播课和线下课程有什么区别？<span class="plus">+</span></button>
+          <div class="faq-a"><p>线上课侧重动作讲解与节拍拆解，适合先了解方法再自行练习；线下课增加分组接数与现场纠正，更适合团队集体参与。两者内容有衔接，可以组合报名，直播回放也会在课后发给学员。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否可以定制属于自己团队的口令脚本？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。进阶课程与编排营都支持定制，教练会根据团队人数、场合与节奏偏好，设计专属的撅起来报数流程。定制脚本会在活动前一周确认，并附一份简明的带队提示卡。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">来一次现场的撅起来报数</h2>
+          <p>留下你的联系方式，我们会在一个工作日内发送体验课安排与口令资料包。你也可以直接到训练馆观摩，无需预约。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="text" id="contactInput" name="contact" placeholder="手机号或微信号" aria-label="手机号或微信号" required>
+          <button class="btn btn-accent" type="submit">预约体验</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="logo" style="color:#fff;margin-bottom:.8rem">
+          <span class="logo-mark">撅起</span>
+          <span>撅起来</span>
+        </a>
+        <p>撅起来是一个专注口令节奏与团队协作的训练品牌。我们围绕撅起来与报数，把简单的动作和整齐的口令变成团队之间自然发生的连接。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#courses">课程体系</a></li>
+          <li><a href="#flow">报数流程</a></li>
+          <li><a href="#workshops">活动安排</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>课程方向</h4>
+        <ul>
+          <li><a href="#courses">校园报数入门</a></li>
+          <li><a href="#courses">团队协作进阶</a></li>
+          <li><a href="#courses">亲子节奏体验</a></li>
+          <li><a href="#courses">兴趣小组进阶</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>训练馆：市中心文体中心三层</li>
+          <li>开放时间：周一至周日 9:00–21:00</li>
+          <li>合作咨询：club@jueqilai.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 撅起来 保留所有权利</span>
+      <span>口令训练 · 报数节奏 · 团队协作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">预约已收到</h3>
+    <p id="modalText">感谢关注撅起来报数训练。我们会在一个工作日内与你联系，并发送体验课安排与基础口令资料。</p>
+    <button class="btn modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "撅起来",
+  "alternateName": "撅起来报数口令训练",
+  "description": "撅起来是一个围绕口令节奏与团队配合展开的趣味训练品牌，提供动作分解、报数节拍、分层课程与线上直播。",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "knowsAbout": ["撅起来", "报数", "口令训练", "团队节奏"],
+  "url": "https://www.jueqilai.example",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "课程咨询",
+    "email": "club@jueqilai.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "撅起来",
+  "url": "https://www.jueqilai.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jueqilai.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 2. 课程标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.course-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? 'flex' : 'none';
+      });
+    });
+  });
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 7. Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* 8. 预约提交弹窗 */
+  var ctaForm = document.getElementById('ctaForm');
+  var contactInput = document.getElementById('contactInput');
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalText = document.getElementById('modalText');
+
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = contactInput.value.trim();
+    if(v.length < 4){
+      modalText.textContent = '请填写有效的手机号或微信号，方便我们发送课程安排。';
+      modalMask.classList.add('show');
+      modalClose.focus();
+      return;
+    }
+    modalText.textContent = '感谢关注撅起来报数训练。我们会在一个工作日内通过「' + v + '」与你联系，并发送体验课安排与基础口令资料。';
+    modalMask.classList.add('show');
+    modalClose.focus();
+    contactInput.value = '';
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+    }
+  });
+})();
+</script>
+</body>
+</html>
