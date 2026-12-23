@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七陌在线_智能客服系统_企业云呼叫中心与全渠道客服机器人</title>
+<meta name="description" content="七陌在线专注企业智能客服系统，提供在线客服、云呼叫中心、客服机器人与全渠道工单，助力企业提升服务效率与客户满意度。">
+<meta name="keywords" content="七陌在线,智能客服系统,云呼叫中心,客服机器人,全渠道客服">
+<meta name="author" content="七陌在线">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.qimozaixian.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="七陌在线_智能客服系统_企业云呼叫中心与全渠道客服机器人">
+<meta property="og:description" content="七陌在线专注企业智能客服系统，提供在线客服、云呼叫中心、客服机器人与全渠道工单，助力企业提升服务效率与客户满意度。">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#1f3d7a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.qimozaixian.example/#org",
+      "name": "七陌在线",
+      "alternateName": "七陌在线智能客服",
+      "url": "https://www.qimozaixian.example/",
+      "description": "七陌在线是面向企业的智能客服与云呼叫中心服务品牌，提供在线客服系统、客服机器人、全渠道工单与数据看板。",
+      "foundingDate": "2016-05-18",
+      "slogan": "让每一次服务对话都清晰可循",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-400-800-7000",
+        "contactType": "customer service",
+        "availableLanguage": ["zh-CN"],
+        "areaServed": "CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.qimozaixian.example/#website",
+      "url": "https://www.qimozaixian.example/",
+      "name": "七陌在线",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.qimozaixian.example/#org" }
+    },
+    {
+      "@type": "Service",
+      "name": "七陌在线智能客服系统",
+      "serviceType": "智能客服系统与云呼叫中心",
+      "provider": { "@id": "https://www.qimozaixian.example/#org" },
+      "areaServed": "CN",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "七陌在线产品与服务",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "在线客服系统" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "云呼叫中心" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "客服机器人" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "全渠道工单系统" } }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "七陌在线客服系统支持哪些接入渠道？",
+          "acceptedAnswer": { "@type": "Answer", "text": "七陌在线支持网站网页、微信公众号、小程序、APP、企业微信、抖音私信、邮件与电话等渠道统一接入，客服可在同一工作台处理多来源会话。" }
+        },
+        {
+          "@type": "Question",
+          "name": "七陌在线云呼叫中心如何计费？",
+          "acceptedAnswer": { "@type": "Answer", "text": "七陌在线云呼叫中心按坐席数与通话分钟数组合计费，支持按月与按年订阅，号码资源与线路费用单独核算，具体以商务报价单为准。" }
+        },
+        {
+          "@type": "Question",
+          "name": "部署七陌在线智能客服系统需要多长时间？",
+          "acceptedAnswer": { "@type": "Answer", "text": "标准版采用云端开通方式，最快当天完成账号与渠道配置；涉及私有化部署或深度定制时，通常需要两到四周完成接口联调与验收。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f3d7a;
+  --brand-2:#2f6fd0;
+  --brand-3:#6ea8f0;
+  --accent:#f0a13c;
+  --ink:#1b2233;
+  --ink-2:#3c465c;
+  --muted:#67728a;
+  --line:#dde5f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --ok:#0f8a5f;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,44,86,.10);
+  --shadow-hover:0 16px 40px rgba(24,44,86,.18);
+  --maxw:1180px;
+  font-size:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;flex:none}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:1px}
+.nav-links{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a.active{color:var(--brand);border-bottom-color:var(--brand-2);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer}
+.nav-toggle:hover{background:#17306a}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#16306a 0%,#1f3d7a 45%,#2f6fd0 100%);color:#fff;padding:4rem 0 4.5rem}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;background:radial-gradient(circle at 30% 30%,rgba(110,168,240,.55),transparent 65%);border-radius:50%;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:2}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.28rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem}
+.hero h1{font-size:2.5rem;line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd28a}
+.hero p.lead{font-size:1.03rem;color:#dfe9fb;margin:0 0 1.6rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.8rem}
+.btn{display:inline-block;border-radius:12px;padding:.78rem 1.5rem;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--accent);color:#2a1c00}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(240,161,60,.4);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;border-top:1px solid rgba(255,255,255,.22);padding-top:1.3rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#c3d5f5}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:1.3rem;backdrop-filter:blur(6px)}
+.chat-demo{background:#fff;color:var(--ink);border-radius:14px;padding:1rem;display:flex;flex-direction:column;gap:.7rem}
+.chat-row{display:flex;gap:.6rem;align-items:flex-start}
+.chat-row.me{flex-direction:row-reverse}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;display:grid;place-items:center;font-size:.75rem;font-weight:700;flex:none}
+.chat-row.me .avatar{background:linear-gradient(135deg,var(--accent),#f7c473);color:#2a1c00}
+.bubble{background:#eef3fb;padding:.55rem .8rem;border-radius:12px;font-size:.86rem;line-height:1.6}
+.chat-row.me .bubble{background:#e3efff}
+.chat-meta{font-size:.72rem;color:var(--muted)}
+.demo-title{color:#dfe9fb;font-size:.85rem;margin:0 0 .8rem;display:flex;justify-content:space-between}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head h2{font-size:1.85rem;line-height:1.35;margin:0 0 .7rem;color:var(--brand)}
+.section-head p{color:var(--muted);margin:0}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:1.5px;color:var(--brand-2);font-weight:700;margin-bottom:.5rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--brand-3)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.icon{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#e6eefc,#d3e3fb);color:var(--brand);display:grid;place-items:center;margin-bottom:.9rem;font-size:1.2rem;font-weight:800}
+
+/* product tabs / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.35rem .8rem}
+.search-box input{border:0;outline:0;font-size:.9rem;padding:.35rem 0;width:180px;color:var(--ink);background:transparent}
+.search-box input::placeholder{color:#98a2b8}
+.product-card{display:flex;flex-direction:column;gap:.7rem}
+.product-card .meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.75rem;color:var(--muted)}
+.badge{background:#eef4ff;color:var(--brand-2);border-radius:6px;padding:.12rem .5rem;font-weight:600}
+.product-card .foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{background:#f2f6fd;border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.like-btn.on{background:#ffe9d2;border-color:var(--accent);color:#8a5300}
+.fav-btn.on{background:#e2f5ec;border-color:var(--ok);color:var(--ok)}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+
+/* scenario */
+.scene-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;list-style:none;padding:0;margin:0}
+.scene-list li{background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.scene-list li:hover{box-shadow:var(--shadow-hover)}
+.scene-list b{display:block;color:var(--brand);margin-bottom:.25rem}
+.scene-list span{font-size:.9rem;color:var(--ink-2)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.8rem;margin-top:1.4rem}
+.timeline::before{content:"";position:absolute;left:.45rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-3),var(--line))}
+.timeline-item{position:relative;padding-bottom:1.5rem}
+.timeline-item::before{content:"";position:absolute;left:-1.5rem;top:.55rem;width:11px;height:11px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px #e6eefc}
+.timeline-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand)}
+.timeline-item time{font-size:.8rem;color:var(--brand-2);font-weight:600;letter-spacing:.5px}
+.timeline-item p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* numbers band */
+.band{background:linear-gradient(120deg,#16306a,#2f6fd0);color:#fff;border-radius:22px;padding:2.2rem 1.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.band b{display:block;font-size:2rem;line-height:1.1}
+.band span{font-size:.86rem;color:#cdddf7}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.8rem;box-shadow:0 4px 14px rgba(24,44,86,.06)}
+.faq summary{font-weight:700;color:var(--brand);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.contact-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem;font-size:.93rem}
+.contact-card dt{color:var(--muted);font-weight:600}
+.contact-card dd{margin:0;color:var(--ink-2)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.contact-card label{display:block;font-size:.84rem;color:var(--muted);margin-bottom:.3rem}
+.contact-card input,.contact-card textarea,.contact-card select{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font-size:.92rem;font-family:inherit;color:var(--ink);background:#fbfdff}
+.contact-card textarea{min-height:96px;resize:vertical}
+.contact-card input:focus,.contact-card textarea:focus,.contact-card select:focus{border-color:var(--brand-2);outline:0;box-shadow:0 0 0 3px rgba(47,111,208,.15)}
+.form-msg{margin-top:.8rem;font-size:.88rem;color:var(--ok);font-weight:600;min-height:1.4em}
+
+/* footer */
+.site-footer{background:#132648;color:#c6d4ec;padding:2.8rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c6d4ec}
+.site-footer a:hover{color:#fff}
+.footer-about{font-size:.88rem;line-height:1.8;color:#a9bbd8;max-width:34ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#93a6c5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.float-actions{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:60}
+.float-actions button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1rem;cursor:pointer;box-shadow:var(--shadow);transition:all .18s ease}
+.float-actions button:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#132648;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;box-shadow:var(--shadow-hover)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(14,25,46,.6);display:none;place-items:center;z-index:100;padding:1rem}
+.modal.open{display:grid}
+.modal-panel{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.7rem;box-shadow:var(--shadow-hover);position:relative}
+.modal-panel h3{margin:0 0 .8rem;color:var(--brand)}
+.modal-panel p{color:var(--ink-2);font-size:.93rem}
+.modal-close{position:absolute;right:.8rem;top:.6rem;background:none;border:0;font-size:1.3rem;color:var(--muted);cursor:pointer;line-height:1}
+.modal-close:hover{color:var(--brand)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero h1{font-size:2.05rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  :root{font-size:15px}
+  .nav-toggle{display:block}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:0;padding:.4rem 6%;box-shadow:var(--shadow);display:none}
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%;border-bottom:1px solid #eef2f8}
+  .nav-links li:last-child{border-bottom:0}
+  .nav-links a{display:block;padding:.8rem 0;width:100%}
+  .hero{padding:2.8rem 0 3rem}
+  .hero h1{font-size:1.62rem}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .grid-3,.grid-2,.scene-list{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr;gap:1rem}
+  .form-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  section{padding:2.6rem 0}
+  .section-head h2{font-size:1.45rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="七陌在线 首页">
+      <span class="logo-mark" aria-hidden="true">七</span>
+      <span>七陌在线<small>智能客服 · 云呼叫中心</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products" class="nav-link">产品矩阵</a></li>
+        <li><a href="#capability" class="nav-link">系统能力</a></li>
+        <li><a href="#scenarios" class="nav-link">应用场景</a></li>
+        <li><a href="#news" class="nav-link">行业动态</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#contact" class="nav-link">联系开通</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">企业级智能客服云平台</span>
+        <h1>七陌在线，让<em>每一次客户对话</em>都清晰可循</h1>
+        <p class="lead">七陌在线把在线客服、云呼叫中心、客服机器人与全渠道工单放进同一套工作台。从访客进入页面到工单闭环，服务过程有记录、有归因、有人工兜底，帮助企业把咨询成本降下来，把满意度提上去。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约产品演示</a>
+          <a class="btn btn-ghost" href="#products">查看产品矩阵</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>24 小时</b><span>全时段智能应答与值班转接</span></div>
+          <div><b>8 类</b><span>主流渠道统一接入一个工作台</span></div>
+          <div><b>99.95%</b><span>专线级可用性 SLA 服务承诺</span></div>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="七陌在线会话工作台示意">
+        <p class="demo-title"><span>七陌在线 · 实时会话</span><span class="chat-meta">渠道：网页 + 公众号</span></p>
+        <div class="chat-demo">
+          <div class="chat-row">
+            <span class="avatar">客</span>
+            <div><div class="bubble">你好，我这边下单后一直显示待发货，能帮忙查一下吗？</div><div class="chat-meta">14:02 · 网页访客</div></div>
+          </div>
+          <div class="chat-row me">
+            <span class="avatar">七</span>
+            <div><div class="bubble">您好，已为您定位到订单号尾号 8823。七陌在线客服机器人已核对物流节点，正在为您转接人工专员。</div><div class="chat-meta">14:02 · 客服机器人 · 3 秒响应</div></div>
+          </div>
+          <div class="chat-row">
+            <span class="avatar">客</span>
+            <div><div class="bubble">可以顺便把发票信息也改一下吗？</div><div class="chat-meta">14:04 · 已自动生成工单 #Q-20471</div></div>
+          </div>
+          <div class="chat-row me">
+            <span class="avatar">七</span>
+            <div><div class="bubble">已记录在工单内，专员会在 30 分钟内回电确认，感谢您的耐心等待。</div><div class="chat-meta">14:04 · 云呼叫中心外呼已排程</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="capability" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">SYSTEM CAPABILITY</span>
+        <h2>七陌在线智能客服系统的六项核心能力</h2>
+        <p>一套系统覆盖接入、分发、应答、质检、沉淀与复盘，减少团队在多个后台之间来回切换的时间损耗，也让管理者第一次能看清服务全貌。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">接</div>
+          <h3>全渠道统一接入</h3>
+          <p>网站网页、微信公众平台、小程序、APP、企业微信、抖音私信、邮件与电话线路全部汇入一个会话队列。访客在任一渠道留下的历史记录都会随会话带过来，客服不必再重复询问“请问之前是谁接待您的”。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">分</div>
+          <h3>智能路由与班次调度</h3>
+          <p>七陌在线支持按业务线、会员等级、语种、地域与技能标签自动派单，空闲时长最短优先、熟客优先、轮询等策略可自由组合。排班表支持跨时区值班，夜间与节假日自动切换机器人值守。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">答</div>
+          <h3>客服机器人与知识库</h3>
+          <p>基于知识库的结构化条目，七陌在线客服机器人能够完成意图识别、多轮追问与答案推荐。人工会话中的优质回复可一键沉淀为知识条目，机器人回答率随运营时间持续爬升。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">核</div>
+          <h3>会话质检与录音质检</h3>
+          <p>在线文本与呼叫录音同样支持抽检与全检，可按关键词、情绪倾向、禁用语与承诺事项自动打分。质检结果直接关联坐席画像，为培训与绩效提供依据，而不是只留下一份没人看的报告。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">单</div>
+          <h3>全渠道工单闭环</h3>
+          <p>会话无法当场解决的问题自动升级为工单，带上原始对话、附件与客户资料流转至二线部门。工单支持 SLA 计时、超时提醒、批量合并与回访满意度收集，处理结果回写会话，客户无需重复描述。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">数</div>
+          <h3>数据看板与经营洞察</h3>
+          <p>接待量、响应时长、解决率、满意度、通话接通率、机器人拦截率等指标统一呈现。七陌在线提供按渠道、按坐席、按时间段的多维下钻，也支持导出明细供财务与运营团队二次分析。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">PRODUCT MATRIX</span>
+        <h2>按需组合的七陌在线产品矩阵</h2>
+        <p>从单人值守的小型电商客服，到数百坐席的集团服务中心，七陌在线都能提供匹配的版本与部署方式。点击下方标签筛选，或用搜索框查找你关心的模块。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="online" type="button">在线客服</button>
+        <button class="chip" data-filter="call" type="button">云呼叫中心</button>
+        <button class="chip" data-filter="bot" type="button">机器人</button>
+        <button class="chip" data-filter="ticket" type="button">工单</button>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="productSearch">搜索产品</label>
+          <input id="productSearch" type="search" placeholder="搜索产品模块…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card product-card" data-cat="online" data-keywords="在线客服 网页会话 访客 工作台">
+          <div class="icon" aria-hidden="true">在</div>
+          <h3>在线客服系统</h3>
+          <div class="meta"><span class="badge">电商</span><span class="badge">零售</span></div>
+          <p>面向官网与商城页面的即时沟通能力，支持主动邀请、快捷回复、常用语、会话转接与 VIP 来访识别。访客停留时长与浏览路径随会话呈现，客服开口前就知道对方在看哪一款商品。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="128">👍 128</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="call" data-keywords="云呼叫中心 外呼 号码 线路 录音">
+          <div class="icon" aria-hidden="true">呼</div>
+          <h3>云呼叫中心</h3>
+          <div class="meta"><span class="badge">金融</span><span class="badge">教育</span></div>
+          <p>无需自建交换机即可开通的呼叫能力，提供全国号码资源、呼叫队列、预测外呼、通话录音与坐席耳麦软电话。七陌在线支持外呼任务批量导入与结果回填，催收、回访、课程邀约等场景开箱即用。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="96">👍 96</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="bot" data-keywords="客服机器人 智能问答 知识库 多轮对话">
+          <div class="icon" aria-hidden="true">智</div>
+          <h3>客服机器人</h3>
+          <div class="meta"><span class="badge">政务</span><span class="badge">医疗</span></div>
+          <p>覆盖售前咨询、订单查询、政策解读与售后引导的智能应答能力。支持多轮追问、槽位抽取与答案置信度控制，不确定时果断转人工，避免机器人在关键环节“自说自话”。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="154">👍 154</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="ticket" data-keywords="工单系统 跨部门 流转 SLA 回访">
+          <div class="icon" aria-hidden="true">工</div>
+          <h3>全渠道工单系统</h3>
+          <div class="meta"><span class="badge">制造</span><span class="badge">物业</span></div>
+          <p>把电话、会话、邮件、表单提交的问题统一成工单，按组织架构与 SLA 规则流转。支持多级审批、超时升级、批量处理与结单回访，跨部门协作的每一步都留下时间戳。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="73">👍 73</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="online" data-keywords="企业微信 私域 社群 客户 跟进">
+          <div class="icon" aria-hidden="true">私</div>
+          <h3>私域客户跟进</h3>
+          <div class="meta"><span class="badge">新零售</span><span class="badge">本地生活</span></div>
+          <p>会话与客户资料打通，员工离职可一键移交客户资源，跟进记录按时间轴沉淀。七陌在线提供社群活跃度统计与话术库，帮助门店顾问在私域里持续经营复购。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="61">👍 61</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="call" data-keywords="语音外呼 质检 培训 坐席 绩效">
+          <div class="icon" aria-hidden="true">评</div>
+          <h3>坐席绩效与培训</h3>
+          <div class="meta"><span class="badge">外包客服</span><span class="badge">呼叫团队</span></div>
+          <p>把接待量、平均响应、满意率与质检得分整合为坐席画像，新人可回听优秀录音、对照话术评分逐项练习。七陌在线支持自定义评分模板，适应不同业务线的考核侧重。</p>
+          <div class="foot">
+            <button class="like-btn" type="button" data-count="48">👍 48</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的产品模块，试试更换关键词，或直接联系七陌在线顾问获取方案建议。</p>
+    </div>
+  </section>
+
+  <section id="scenarios" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">SCENARIOS</span>
+        <h2>七陌在线在行业中的典型落地方式</h2>
+        <p>不同行业的服务节奏差异很大，七陌在线把通用能力拆成可配置的模块，再由实施顾问结合业务流程完成落地。</p>
+      </div>
+      <ul class="scene-list">
+        <li>
+          <b>电商零售：大促期间的峰值承接</b>
+          <span>促销开售前后咨询量常常翻倍，七陌在线通过机器人拦截高频问题、临时坐席弹性扩容与排队公告，把响应时长稳定在可接受范围，避免客服被重复提问淹没。</span>
+        </li>
+        <li>
+          <b>教育培训：课程顾问与教务协同</b>
+          <span>咨询来自短视频、私信与官网表单，七陌在线统一归集线索并分配跟进人，试听预约、退费咨询等事项自动生成工单交教务处理，减少线索在流转中遗失。</span>
+        </li>
+        <li>
+          <b>医疗健康：院前咨询与分诊引导</b>
+          <span>患者对挂号、检查流程与就诊时间的问题高度重复，七陌在线客服机器人先做引导与信息收集，遇到症状类问题立即转人工，并保留完整记录供后续追问。</span>
+        </li>
+        <li>
+          <b>金融服务：合规质检与工单留痕</b>
+          <span>每一通电话与每一段会话都可检索，七陌在线的双录与质检能力帮助团队满足合规要求，异常承诺与禁用语会被自动标记并进入复核队列。</span>
+        </li>
+        <li>
+          <b>制造与设备售后：报修与配件申请</b>
+          <span>设备故障描述、序列号与现场照片随工单一起流转到工程师，工单结单后回访满意度。七陌在线让报修进度对客户可见，减少反复催单带来的沟通成本。</span>
+        </li>
+        <li>
+          <b>SaaS 与科技服务：工单驱动的技术支持</b>
+          <span>会话升级为工单后进入技术支持队列，SLA 计时清晰可见。知识库沉淀常见故障与解决方案，一线处理不了的问题自动升级，服务过程可追溯。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">NEWS &amp; INSIGHT</span>
+        <h2>七陌在线的产品动态与服务洞察</h2>
+        <p>我们持续观察企业服务侧的真实需求变化，并把这些变化反馈到版本迭代与实施方法中。</p>
+      </div>
+      <div class="grid-2">
+        <div class="timeline">
+          <div class="timeline-item">
+            <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+            <h3>七陌在线工作会话队列上线优先策略编排</h3>
+            <p>新版允许把会员等级、历史投诉与服务承诺有效期同时作为路由条件，客服主管可在页面上直接拖拽调整优先级顺序，修改即时生效，无需提工单等排期。上线首月，试点客户的会话平均等待时长下降约两成。</p>
+          </div>
+          <div class="timeline-item">
+            <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+            <h3>客服机器人知识库支持批量导入与冲突检测</h3>
+            <p>运营人员可以通过表格一次导入数百条问答，系统会自动识别语义重复与答案冲突条目并逐条提示。七陌在线同步开放知识命中热点统计，帮助团队把有限的人力投到最常被问到的问题上。</p>
+          </div>
+          <div class="timeline-item">
+            <time datetime="2026-09-12">2026 年 9 月 12 日</time>
+            <h3>云呼叫中心线路质检报告缩短至分钟级输出</h3>
+            <p>借助通话语音转写能力，质检报告不再局限于抽样人工听音。七陌在线在保证合规留痕的前提下，将质检结果与坐席绩效看板直接打通，主管可在次日晨会前完成针对性复盘。</p>
+          </div>
+          <div class="timeline-item">
+            <time datetime="2026-08-26">2026 年 8 月 26 日</time>
+            <h3>发布中小团队轻量版七陌在线客服套件</h3>
+            <p>面向十人以下服务团队，轻量版保留全渠道接入、快捷回复与工单流转等高频功能，去掉复杂的流程编排界面，开箱即用。客服主管可以在半天内完成渠道配置与话术初始化。</p>
+          </div>
+        </div>
+        <div class="card" style="align-self:start">
+          <h3>服务运营观察：被忽视的三个时间点</h3>
+          <p>在与数百家企业服务团队交流后，七陌在线整理出三个最容易流失客户的时间点。第一是首次响应后的第二轮跟进，很多会话在客服发出第一条消息后就没有下文，原因往往是坐席同时接待过多会话而遗漏了补充询问。</p>
+          <p>第二是会话结束但工单未结单的等待期，客户看不到进度，只能反复进入对话追问。七陌在线建议在工单状态变化时主动推送通知，把“还要等多久”这个问题的答案交给系统来回答。</p>
+          <p>第三是售后回访窗口，满意度评价如果只出现在会话关闭的瞬间，回收率往往很低。把回访做成可预约的独立触点，再配合简短的选项式问卷，才能拿到真正可用的反馈数据。</p>
+          <p>这些看起来细碎的环节，恰恰决定了客户对整个服务团队的主观印象。七陌在线的产品迭代也大多围绕这类具体痛点展开，而不是追求功能清单的长度。</p>
+        </div>
+      </div>
+
+      <div class="band" style="margin-top:2.4rem" aria-label="七陌在线关键指标">
+        <div><b>32,000+</b><span>服务中的企业与门店</span></div>
+        <div><b>1.6 亿</b><span>年度承接的客户会话</span></div>
+        <div><b>68%</b><span>机器人可拦截的高频问题占比</span></div>
+        <div><b>4.7 / 5</b><span>客户对服务过程的平均评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="tag">FAQ</span>
+        <h2>关于七陌在线的常见问题</h2>
+        <p>以下是客户在选型与实施阶段最常提出的疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>七陌在线客服系统支持哪些接入渠道？</summary>
+          <p>七陌在线支持网站网页、微信公众号与小程序、APP、企业微信、抖音私信、邮件以及电话线路等渠道统一接入。客服在同一个工作台内处理多来源会话，访客切换渠道时历史记录会随会话带过来，减少重复沟通。</p>
+        </details>
+        <details>
+          <summary>云呼叫中心的号码和线路如何配置？</summary>
+          <p>七陌在线提供全国范围内的号码资源申请与线路接入服务，支持按地区分配号码、设置呼叫队列与转接规则。外呼任务可在后台批量导入名单并设定外呼时段，接通结果自动回填到对应客户记录中。</p>
+        </details>
+        <details>
+          <summary>客服机器人需要多久才能配好并投入使用？</summary>
+          <p>如果已有整理好的问答表格，七陌在线客服机器人通常可以在两个工作日内完成导入、测试与上线。知识条目较少时，建议先覆盖订单查询、退换货流程、营业时间等高频问题，再根据命中数据逐步补充。</p>
+        </details>
+        <details>
+          <summary>系统部署周期和方式有哪些选择？</summary>
+          <p>标准版采用云端开通，完成账号与渠道配置后即可使用，最快当天上线。涉及私有化部署、专属线路或深度接口联调的客户，七陌在线通常需要两到四周完成环境搭建、联调与验收测试。</p>
+        </details>
+        <details>
+          <summary>会话数据与录音的保存期限如何设置？</summary>
+          <p>七陌在线支持按企业要求设定会话文本、通话录音与工单附件的保存期限，并可按角色配置查看与导出权限。所有敏感操作都会记录审计日志，便于合规检查与内部追溯。</p>
+        </details>
+        <details>
+          <summary>是否可以对服务数据进行自定义统计？</summary>
+          <p>可以。七陌在线的数据看板支持选择指标、时间范围与分组维度自行组合报表，例如按渠道统计解决率、按坐席统计响应时长。报表可保存为常用视图，也支持导出明细由企业自行做进一步分析。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CONTACT</span>
+        <h2>预约七陌在线顾问，一起梳理你的服务流程</h2>
+        <p>告诉我们你的行业、团队规模与当前最头疼的环节，顾问会在一个工作日内给出渠道接入建议与版本配置思路。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div>
+                <label for="name">联系人</label>
+                <input id="name" name="name" type="text" placeholder="请输入您的姓名" required>
+              </div>
+              <div>
+                <label for="company">企业名称</label>
+                <input id="company" name="company" type="text" placeholder="请输入企业或团队名称">
+              </div>
+            </div>
+            <div class="form-row" style="margin-top:.8rem">
+              <div>
+                <label for="phone">联系电话</label>
+                <input id="phone" name="phone" type="tel" placeholder="用于顾问回电沟通" required>
+              </div>
+              <div>
+                <label for="size">服务团队规模</label>
+                <select id="size" name="size">
+                  <option>1—5 人</option>
+                  <option>6—20 人</option>
+                  <option>21—100 人</option>
+                  <option>100 人以上</option>
+                </select>
+              </div>
+            </div>
+            <div style="margin-top:.8rem">
+              <label for="need">希望优先解决的环节</label>
+              <textarea id="need" name="need" placeholder="例如：大促期间咨询排队太长、外呼接通率不理想、工单跨部门流转慢…"></textarea>
+            </div>
+            <div class="hero-actions" style="margin:1.1rem 0 .2rem">
+              <button class="btn btn-primary" type="submit">提交预约</button>
+            </div>
+            <p class="form-msg" id="formMsg" role="status"></p>
+          </form>
+        </div>
+        <div class="contact-card">
+          <dl>
+            <dt>服务热线</dt><dd>400-800-7000（工作日 9:00—21:00）</dd>
+            <dt>商务邮箱</dt><dd>hello@qimozaixian.example</dd>
+            <dt>总部地址</dt><dd>北京市海淀区知春路 66 号七陌在线大厦 12 层</dd>
+            <dt>实施支持</dt><dd>提供远程部署指导与坐席培训，大客户可安排驻场顾问</dd>
+            <dt>服务方式</dt><dd>云端订阅、混合部署与私有化部署均可按需选择</dd>
+          </dl>
+          <p style="font-size:.9rem;color:var(--muted);margin-top:1rem">七陌在线建议在演示前准备一份真实的问题清单，顾问会围绕清单逐条演示系统处理方式，便于评估匹配度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>七陌在线</h4>
+        <p class="footer-about">七陌在线是面向企业的智能客服与云呼叫中心服务品牌，以在线客服、客服机器人与全渠道工单为核心，帮助团队把服务过程变得可管理、可衡量、可改进。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#products">在线客服系统</a></li>
+          <li><a href="#products">云呼叫中心</a></li>
+          <li><a href="#products">客服机器人</a></li>
+          <li><a href="#products">全渠道工单系统</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解七陌在线</h4>
+        <ul>
+          <li><a href="#capability">核心能力</a></li>
+          <li><a href="#scenarios">应用场景</a></li>
+          <li><a href="#news">产品动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li><a href="#contact">预约演示</a></li>
+          <li><a href="#contact">方案咨询</a></li>
+          <li><a href="#faq">部署说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 七陌在线 · 智能客服系统与云呼叫中心服务</span>
+      <span>本页内容用于展示七陌在线的产品与服务能力</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-actions">
+  <button id="copyLink" type="button" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">七陌在线提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航锚点高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){ a.classList.remove('active'); });
+          var active = links.filter(function(a){ return a.getAttribute('href') === '#' + en.target.id; })[0];
+          if(active) active.classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 产品标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product-card'));
+  var searchInput = document.getElementById('productSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    var liked = false;
+    var base = parseInt(btn.dataset.count, 10) || 0;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('on', liked);
+      btn.textContent = '👍 ' + (liked ? base + 1 : base);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这个模块点赞' : '已取消点赞');
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('on', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，稍后可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  /* 预约表单的前端反馈 */
+  var form = document.getElementById('contactForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var phone = form.phone.value.trim();
+    if(name === '' || phone === ''){
+      msg.style.color = '#c0392b';
+      msg.textContent = '请先填写联系人与联系电话，方便顾问回电。';
+      return;
+    }
+    if(!/^[0-9+\-\s]{6,20}$/.test(phone)){
+      msg.style.color = '#c0392b';
+      msg.textContent = '联系电话格式看起来不太对，请检查后再提交。';
+      return;
+    }
+    msg.style.color = 'var(--ok)';
+    msg.textContent = '预约信息已提交，七陌在线顾问将在一个工作日内与您联系。';
+    openModal('预约已收到', '感谢您的关注。七陌在线顾问会结合您填写的团队规模与待解决环节，准备针对性的演示脚本，并在一个工作日内通过预留电话与您确认时间。');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
